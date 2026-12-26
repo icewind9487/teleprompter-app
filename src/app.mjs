@@ -112,6 +112,123 @@ if (builtInEmuScript) {
     }
   }
 }
+const internetReport = {
+  id: 'internet-origins-v1',
+  title: '網際網路的秘密起源｜四人中英對照',
+  content: `# 開場與課本 Unit 1 & Unit 4
+S 說書人：【動作：對著鏡頭露出神秘的微笑，身體微微前傾】Hello everyone, and welcome back to History Unplugged! I’m your host. Today, I want to start with a weird question. 【動作：環顧三位來賓】 What do your smartphone, your smart watch, and a Cold War nuclear bunker have in common?
+[中譯] 哈囉大家好，歡迎回到《歷史解密》！我是你們的主持人。今天，我想先問一個奇怪的問題。你們的智慧型手機、智慧手錶，和冷戰時期的核子碉堡有什麼共同點？
+
+A 發問者A：【動作：一臉困惑，抓了抓頭】A nuclear bunker? Uh... maybe both of them have no Wi-Fi signal?
+[中譯] 核子碉堡？呃 ⋯⋯ 也許它們都沒有 Wi-Fi 訊號？
+
+B 發問者B：【動作：笑著搖搖頭，舉手補充】Wait, no—both of them rely on computers and networks! That actually sounds like what we just studied in our textbook!
+[中譯] 等等，不對 —— 它們都仰賴電腦和網路！這聽起來很像我們剛在課本裡學過的內容！
+
+E 回答者：【動作：點頭微笑，比出「答對了」的手勢】Exactly right! In Unit 1: The Internet, we learned about the origin of the Internet and how the Internet of Things connects our everyday devices. And in Unit 4: Computers, we looked at computer basics—hardware, software—and even Alan Turing, the father of modern computer science.
+[中譯] 完全正確！在第一課《網際網路》中，我們學到了網際網路的起源，以及物聯網如何連結我們日常的裝置。而在第四課《電腦》中，我們看了電腦的基礎知識 —— 硬體、軟體 —— 甚至還有現代電腦科學之父艾倫 · 圖靈。
+
+S 說書人：【動作：笑著拍手，轉向鏡頭】Spot on! When we study Unit 1 and Unit 4, we usually think about friendly stuff: checking social media, writing homework on a laptop, or asking a smart speaker for the weather.
+[中譯] 說得太好了！當我們讀第一課和第四課時，通常會想到很生活化的東西：滑社群媒體、用筆電寫作業，或是問智慧音箱天氣如何。
+
+A 發問者A：【動作：假裝抱著自己的手機，一臉深情】Yeah! My laptop and the Internet are my best friends. I can’t even imagine going one day without them!
+[中譯] 對啊！我的筆電和網路是我最好的朋友。我根本無法想像沒有它們的一天！
+
+B 發問者B：【動作：雙手抱胸，一臉懷疑地看向 Host】So what’s the twist? Why did you mention nuclear bunkers at the start of the show?
+[中譯] 那反轉是什麼？你為什麼在節目一開始提到核子碉堡？
+
+S 說書人：【動作：身體向前傾，壓低聲音營造緊張氣氛】Because the Internet and modern computer networks weren’t invented so you could watch funny cat videos. They were born out of fear, spies, and the Cold War! Expert, take us back to the 1950s!
+[中譯] 因為網際網路和現代電腦網路，並不是為了讓你們看搞笑貓咪影片而發明的。它們誕生於恐懼、間諜與冷戰！專家，帶我們回到 1950 年代吧！
+
+# 冷戰、史普尼克一號與秘密網路
+E 回答者：【動作：手勢沉穩地比劃，像在說一個機密故事】Let’s rewind to October 4, 1957. It was the height of the Cold War between the United States and the Soviet Union. Suddenly, Americans heard shocking news on the radio. The Soviets had just launched Sputnik 1—the very first artificial satellite in human history—into space!
+[中譯] 讓我們把時間倒回 1957 年 10 月 4 日。當時正是美國與蘇聯冷戰最激烈的時期。突然間，美國人在收音機裡聽到震驚的消息：蘇聯剛把人類歷史上第一顆人造衛星「史普尼克一號」發射上太空！
+
+A 發問者A：【動作：瞪大眼睛，倒抽一口氣】Wait—a satellite? That sounds cool for science! Why were people in the U.S. so scared?
+[中譯] 等等 —— 人造衛星？對科學來說聽起來超酷的啊！為什麼美國人這麼害怕？
+
+E 回答者：【動作：表情變得嚴肅】Because if the Soviets could put a satellite in space, they might also be able to launch a nuclear missile across the ocean! The U.S. government fell into pure panic.
+[中譯] 因為如果蘇聯能把衛星送上太空，他們就也可能發射核子飛彈橫跨大洋！美國政府因此陷入極度恐慌。
+
+B 發問者B：【動作：身體前傾，一臉認真地分析】I get it. It was a technology race! And in a war, the first thing an enemy attacks is your communication system, right?
+[中譯] 我懂了，那是一場科技競賽！而且在戰爭中，敵人最先攻擊的就是你的通訊系統，對吧？
+
+E 回答者：【動作：打了一個響指，稱讚地看著 Questioner B】Bingo! In the 1950s and 1960s, computers were massive machines—as big as an entire room! And all the important military information was stored in just a few central locations. If one bomb hit a central computer hub, the entire country’s defense system would go blind.
+[中譯] 答對了！在 1950 和 1960 年代，電腦是像整個房間一樣巨大的機器！而且所有重要的軍事資訊都儲存在少數幾個中心地點。只要一顆炸彈擊中中央電腦樞紐，整個國家的防禦系統就會瞬間癱瘓。
+
+S 說書人：【動作：對著鏡頭攤開雙手，提高語氣】Think about that! Imagine if your whole school’s Wi-Fi depended on just one giant computer in the principal’s office. If someone unplugged it—boom! Everything stops.
+[中譯] 想想看！假設你們全校的 Wi-Fi 都只靠校長室裡的一台大電腦。如果有人把插頭拔掉 —— 轟！一切都停擺了。
+
+A 發問者A：【動作：雙手抱頭，做出崩潰的表情】That would be a nightmare! So what did the U.S. military do?
+[中譯] 那簡直是惡夢！所以美國軍方怎麼辦？
+
+E 回答者：【動作：豎起一根食指，放慢語速】In 1958, the U.S. created a secret-sounding agency called ARPA—the Advanced Research Projects Agency. Their mission was simple, yet brilliant: build a computer network with NO single center.
+[中譯] 在 1958 年，美國成立了一個聽起來很神秘的機構，叫做 ARPA—— 高級研究計畫署。他們的任務簡單卻非常聰明：打造一個沒有單一中心的電腦網路。
+
+B 發問者B：【動作：眉頭微皺，用手比劃網路的樣子】Wait, no center? How does a computer network work if there’s no main boss computer?
+[中譯] 等等，沒有中心？如果沒有一台當老大的主電腦，電腦網路要怎麼運作？
+
+E 回答者：【動作：雙手在空中交錯，像畫出一張蜘蛛網】Think of it like a spider web! Instead of sending one huge message down one single road, scientists developed something called packet switching. They chopped every message into tiny pieces—called “packets”—and sent them through different paths across the web.
+[中譯] 把它想像成一張蜘蛛網！科學家發展出了一種叫做「封包交換」的技術，不是把一大條訊息走單一路線送出，而是把每則訊息切成叫做「封包」的小碎片，透過網路裡不同的路徑傳送。
+
+A 發問者A：【動作：拍手驚嘆，露出一副恍然大悟的表情】Oh! So even if an enemy destroyed one computer or cut one cable in the middle...
+[中譯] 喔！所以就算敵人摧毀了一台電腦，或是剪斷中間的一條電纜 ⋯⋯
+
+E 回答者：【動作：笑著接話】...the packets would automatically reroute around the damage and still arrive at the destination! In 1969, this survival network officially went live. It was called ARPANET—the true grandfather of today’s Internet!
+[中譯] ⋯⋯ 這些封包就會自動繞過受損的地方，依然能抵達目的地！在 1969 年，這個求生網路正式上線，它叫做ARPANET—— 也就是今天網際網路真正的祖父！
+
+S 說書人：【動作：點頭微笑，露出佩服的表情】And remember Unit 4? Computers back then weren’t sleek laptops. They were giant machines with spinning tapes and blinking lights, connected by heavy phone lines across four American universities.
+[中譯] 還記得第四課嗎？當時的電腦可不是輕薄的筆電，而是有轉動磁帶和閃爍燈光的巨大機器，靠著厚重的電話線連接起美國的四所大學。
+
+B 發問者B：【動作：忍不住笑出來，一臉不可思議】Wait a second. So they built a high-tech, bomb-proof Cold War network... and they connected four universities?
+[中譯] 等一下，所以他們建了一個高科技、防轟炸的冷戰網路 ⋯⋯ 結果只連了四所大學？
+
+E 回答者：【動作：輕笑幾聲】Yep! Scientists at universities like UCLA and Stanford were actually the ones doing the research for the government. And here’s the funniest part: Cold War spies and military fear built the pipes, but once people realized how fast they could share data, the network stopped being just a defense project—it became a tool for everyone.
+[中譯] 沒錯！像是加州大學洛杉磯分校和史丹佛大學的科學家，其實就是幫政府做研究的人。最有趣的地方在這裡：冷戰間諜和軍事恐懼鋪好了管線，但一旦人們發現分享資料可以這麼快，這個網路就不再只是國防計畫 —— 它變成了屬於所有人的工具。
+
+A 發問者A：【動作：一臉興奮地看著自己的手機】That is mind-blowing! So every time I send a meme or join a video call, I’m actually using technology designed to survive a nuclear attack!
+[中譯] 太震撼了！所以每次我傳梗圖或視訊通話時，我其實都在用當初為了在核子攻擊下存活而設計的科技！
+
+S 說書人：【動作：幽默地對鏡頭點頭】Pretty much! Talk about a plot twist in history.
+[中譯] 差不多就是這樣！這真是歷史上的一大反轉。
+
+# 連結回現代與結尾
+S 說書人：【動作：微笑看著三位來賓，做總結手勢】Let’s pause and look at how far we’ve come. In Unit 4, we learned how computers grew from giant room-sized machines—inspired by pioneers like Alan Turing—into the tiny chips inside our pockets.
+[中譯] 讓我們停下來看看我們走了多遠。在第四課中，我們學到電腦如何從佔滿整個房間的巨大機器 —— 在艾倫 · 圖靈等先驅的啟發下 —— 演變成我們口袋裡的微小晶片。
+
+E 回答者：【動作：接話補充，語氣溫柔】And in Unit 1, we see how that Cold War spider web—ARPANET—evolved into the global Internet and the Internet of Things we use every single day.
+[中譯] 而在第一課中，我們看到那個冷戰時期的蜘蛛網 ——ARPANET—— 如何演變成我們每天使用的全球網際網路與物聯網。
+
+B 發問者B：【動作：點頭，露出微笑】Honestly, knowing the history makes it feel completely different. It’s a bit ironic, isn’t it? Something invented out of fear during a war ended up connecting the whole world together.
+[中譯] 說真的，了解這段歷史讓感覺完全不同了。有點諷刺，不是嗎？一個在戰爭中因恐懼而發明的東西，最後卻把全世界連結在一起。
+
+A 發問者A：【動作：舉起手中的水杯像乾杯一樣】I’ll drink to that! Though I’m still glad we use it for gaming and homework instead of hiding in bunkers.
+[中譯] 我敬這一句！不過我還是很開心我們現在用它來打遊戲和寫作業，而不是躲在碉堡裡。
+
+S 說書人：【動作：熱情地對著鏡頭比手勢收尾】Well said! Next time your Wi-Fi lags, just remember—at least you’re not waiting for a giant 1960s computer to survive a nuclear blast! Thank you for watching History Unplugged. See you next time!
+[中譯] 說得太好了！下次你的 Wi-Fi 卡頓時，只要記住 —— 至少你不是在等一台 1960 年代的巨大電腦從核爆中存活下來！感謝收看《歷史解密》，我們下次見！
+
+All 全體：【動作：一起對著鏡頭微笑揮手】Bye!
+[中譯] 掰掰！`,
+};
+const reportKey = STORAGE_KEY + '-' + internetReport.id;
+try {
+  if (!storageAvailable || !window.localStorage.getItem(reportKey)) {
+    if (!state.scripts.some(script => script.id === internetReport.id)) {
+      state.scripts.unshift(createScript(internetReport));
+      state.activeScriptId = internetReport.id;
+      state.settings = sanitizeSettings({
+        ...state.settings, playbackMode: 'turn', multiSpeakerMode: true,
+        colorfulCues: true, focusSpeaker: '',
+        speakerColors: { ...EMU_WAR_SPEAKER_COLORS, ...state.settings.speakerColors },
+      });
+    }
+    if (storageAvailable && saveState(window.localStorage, STORAGE_KEY, state)) {
+      window.localStorage.setItem(reportKey, '1');
+    }
+  }
+} catch { storageAvailable = false; }
+
 const TURN_MODE_SEED_KEY = 'teleprompter-app-seeded-turn-mode-v1';
 if (storageAvailable) {
   try {
